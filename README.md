@@ -219,6 +219,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 
 # Marketing Strategy and Growth
 
+- [Marketing Primitives](https://marketingprimitives.com/) - Proven creative marketing moves, documented with 2,000+ real ads and campaigns
 - [Difference between SLG, MLG, and PLG](https://blog.close.com/product-led-sales-led-marketing-led/)
 - [The Ultimate Growth Strategy Guide: 26 Growth Strategy Techniques from 7 Tech Startups](https://totempool.com/blog/growth-strategy/)
 - [Growth Marketing Summit: Marketing with Speed and Data](https://valchanova.me/growth-marketing-summit)
